@@ -15,4 +15,3 @@
 @RunWith(SpringRunner::class)
 ＠Test
 Controller 類別作成方法
-
