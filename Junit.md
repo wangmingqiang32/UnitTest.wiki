@@ -14,10 +14,15 @@
 必要な注釈追加：
 @RunWith(SpringRunner::class)
 ＠Test
-Controller 類別作成方法
+* Controller 類別作成方法
+
 ![](https://github.com/wangmingqiang32/UnitTest/blob/master/images/controller.png)
-Service類別作成方法
+
+* Service 類別作成方法
+
 ![](https://github.com/wangmingqiang32/UnitTest/blob/master/images/service.png)
-ユニット方法実行
+
+* ユニット方法実行
 方法選択→RunAs→Kotlin Junit Test
+
 ![](https://github.com/wangmingqiang32/UnitTest/blob/master/images/image-20191217-105430.png)
